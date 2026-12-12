@@ -1,5 +1,5 @@
-github.com/klauspost/compress v1.19.2 h1:hMRETovs/pu/dVWN7zIT1PGG8t509MwT6bO7XSi26R8=
-github.com/klauspost/compress v1.19.2/go.mod h1:cwPg85FWrGar70rWktvGQj8/hthj3wpl0PGDogxkrSQ=
+github.com/klauspost/compress v1.20.2 h1:v5tiZvm1KGLyg5d5oXdXe3lsSPrbEUiKoXGia//I7Qo=
+github.com/klauspost/compress v1.20.2/go.mod h1:LUdAzn7YLVvxLpc7y3V1m40wESHTgc1422pwwBSKYuI=
 github.com/pashagolub/pglogwatch v1.1.0 h1:638/XUHynXug3EUjHs5UukBmelklkFkKsYFNbcLv4Eo=
 github.com/pashagolub/pglogwatch v1.1.0/go.mod h1:auYsGfuAR3PrA8+lWPsgo6u0SwXCcwPrHuWaH/hizXA=
 github.com/pashagolub/pglogwatch/compress v1.1.0 h1:3+XeAWy4cWbRLlS7Wliy0T9vnDHKj6EgIgB7idwbpPg=
